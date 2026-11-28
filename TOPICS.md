@@ -19,6 +19,14 @@ Scandals / collapses / manias:
 - Zimbabwe hyperinflation / Weimar Germany hyperinflation
 - Mt. Gox
 - Kodak / Blockbuster / Nokia: giants that missed the future
+African money stories (less competition + home audience — research extra carefully, allegations as allegations):
+- MMM Nigeria: the Ponzi scheme millions of Nigerians joined (2016)
+- Menzgold Ghana: the gold investment that froze
+- Nigeria's 2009 bank crisis: when the central bank fired five bank CEOs
+- Nigeria's 2023 naira cash crunch
+- CBEX (2025): the crypto platform collapse in Nigeria — verify every number
+- Zimbabwe hyperinflation: the 100-trillion-dollar note
+- How Dangote built Africa's biggest fortune (business story, no allegations unless sourced)
 Personal money explainers:
 - Compound interest: why starting at 20 beats starting at 30
 - Inflation explained: why your money buys less every year
