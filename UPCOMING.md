@@ -7,7 +7,7 @@ If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resiz
 |------|------|-------|----------------|--------|
 | Fri 2026-11-27 | theranos | Theranos Explained: The $9 Billion Blood Test That Never Worked | "$9B" / "FAKE" | posted (v0MgYHzTsMc) |
 | Sat 2026-11-28 | svb | Silicon Valley Bank Explained: The $42 Billion Bank Run | "$42B" / "IN 1 DAY" | posted (dV9HlES0nOI) |
-| Sun 2026-11-29 | compound-interest | Why Starting at 20 Beats Starting at 30 (The Math Is Brutal) | "START AT 20" / "NOT 30" | planned |
+| Sun 2026-11-29 | compound-interest | Why Starting at 20 Beats Starting at 30 (The Math Is Brutal) | "START AT 20" / "NOT 30" | posted (ZM5oqEELj20) |
 | Mon 2026-11-30 | archegos | He Lost $20 Billion in 2 Days — The Archegos Story | "$20B" / "2 DAYS" | planned |
 | Tue 2026-12-01 | barings | One Trader Secretly Destroyed a 233-Year-Old Bank | "ONE TRADER" / "BANK GONE" | planned |
 | Wed 2026-12-02 | lottery | Why So Many Lottery Winners End Up Broke | "WON IT ALL" / "THEN BROKE" | planned |

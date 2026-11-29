@@ -28,7 +28,7 @@ African money stories (less competition + home audience — research extra caref
 - Zimbabwe hyperinflation: the 100-trillion-dollar note
 - How Dangote built Africa's biggest fortune (business story, no allegations unless sourced)
 Personal money explainers:
-- Compound interest: why starting at 20 beats starting at 30
+- [USED 2026-11-29] Compound interest: why starting at 20 beats starting at 30
 - Inflation explained: why your money buys less every year
 - Why lottery winners go broke
 - Buy now, pay later: the hidden cost
