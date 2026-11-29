@@ -2,7 +2,7 @@
 Scandals / collapses / manias:
 - Theranos: the $9 billion blood test that never worked — USED 2026-11-27
 - Long-Term Capital Management: when Nobel winners almost broke Wall Street
-- Silicon Valley Bank: the 48-hour bank run (2023)
+- Silicon Valley Bank: the 48-hour bank run (2023) — USED 2026-11-28
 - Archegos: how one man lost $20 billion in two days
 - Terra/Luna: the $40 billion crypto crash
 - Barings Bank: the trader who sank a 233-year-old bank

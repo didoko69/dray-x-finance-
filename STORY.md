@@ -6,6 +6,7 @@ Goal: a TRUE story told like a thriller. The viewer is curious, shocked and keep
 - Open on the single most dramatic real moment, with one big sourced number: "On March 9th, 2023, customers asked for 42 billion dollars back. In one day."
 - Then the question: "How does a bank that big die in 48 hours?" Promise exactly what the title and thumbnail promised.
 - Never open with background, dates lists, or "In this video".
+- (2026-11-29, avg viewed was 19.8%) Cold open ≤ 20 s. Show the 2–3 open questions on screen by 0:45. A new shot or camera move every 4–6 s until 1:30. No backstory before 1:00 — start in the crisis, go back after.
 
 ## 2. Curiosity — open loops
 - Plant 2–3 questions early (who knew? why did nobody stop it? where did the money go?). Answer one per chapter while opening a new one.
