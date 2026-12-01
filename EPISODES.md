@@ -6,3 +6,4 @@
 | 2026-11-28 | svb | Silicon Valley Bank Explained: The $42 Billion Bank Run | dV9HlES0nOI https://www.youtube.com/watch?v=dV9HlES0nOI (10:10, Daniel's thumb "$42B / IN 1 DAY") |
 | 2026-11-29 | compound-interest | Why Starting at 20 Beats Starting at 30 (The Math Is Brutal) | ZM5oqEELj20 https://www.youtube.com/watch?v=ZM5oqEELj20 (9:40, Daniel's thumb "START AT 20 / NOT 30"; Short GYrHDYVegfw https://www.youtube.com/watch?v=GYrHDYVegfw) |
 | 2026-11-30 | archegos | He Lost $20 Billion in 2 Days — The Archegos Story | Q_ANkktEdJI https://www.youtube.com/watch?v=Q_ANkktEdJI (10:42, Daniel's thumb "$20B / 2 DAYS"; Short pArnvoZS9bc https://www.youtube.com/watch?v=pArnvoZS9bc) |
+| 2026-12-01 | barings | One Trader Secretly Destroyed a 233-Year-Old Bank | 7wXSMreoBhQ https://www.youtube.com/watch?v=7wXSMreoBhQ (10:28, Daniel's thumb "ONE TRADER / BANK GONE"; Short czgOr2fUE6k https://www.youtube.com/watch?v=czgOr2fUE6k) |

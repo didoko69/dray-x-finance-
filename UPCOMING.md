@@ -9,6 +9,13 @@ If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resiz
 | Sat 2026-11-28 | svb | Silicon Valley Bank Explained: The $42 Billion Bank Run | "$42B" / "IN 1 DAY" | posted (dV9HlES0nOI) |
 | Sun 2026-11-29 | compound-interest | Why Starting at 20 Beats Starting at 30 (The Math Is Brutal) | "START AT 20" / "NOT 30" | posted (ZM5oqEELj20) |
 | Mon 2026-11-30 | archegos | He Lost $20 Billion in 2 Days — The Archegos Story | "$20B" / "2 DAYS" | posted (Q_ANkktEdJI) |
-| Tue 2026-12-01 | barings | One Trader Secretly Destroyed a 233-Year-Old Bank | "ONE TRADER" / "BANK GONE" | planned |
+| Tue 2026-12-01 | barings | One Trader Secretly Destroyed a 233-Year-Old Bank | "ONE TRADER" / "BANK GONE" | posted (7wXSMreoBhQ) |
 | Wed 2026-12-02 | lottery | Why So Many Lottery Winners End Up Broke | "WON IT ALL" / "THEN BROKE" | planned |
 | Thu 2026-12-03 | terra-luna | How $40 Billion Vanished in One Week (Terra Luna) | "$40B" / "ERASED" | planned |
+| Fri 2026-12-04 | ltcm | Nobel Prize Winners Nearly Broke Wall Street in 1998 | "NOBEL WINNERS" / "BROKE WALL ST" | planned |
+| Sat 2026-12-05 | mmm-nigeria | The Ponzi Scheme Millions of Nigerians Joined (MMM) | "MMM" / "MILLIONS JOINED" | planned |
+| Sun 2026-12-06 | inflation | Why Your Money Buys Less Every Year (Inflation Explained Simply) | "YOUR MONEY" / "SHRINKING" | planned |
+| Mon 2026-12-07 | worldcom | The $11 Billion Fraud Hidden in Plain Sight (WorldCom) | "$11B" / "HIDDEN" | planned |
+| Tue 2026-12-08 | ponzi | The Man Who Gave Ponzi Schemes Their Name | "PONZI" / "THE ORIGINAL" | planned |
+| Wed 2026-12-09 | credit-suisse | How a 167-Year-Old Bank Died in One Weekend (Credit Suisse) | "167 YEARS" / "ONE WEEKEND" | planned |
+| Thu 2026-12-10 | emergency-fund | How Much Emergency Money Do You Really Need? | "SAVE THIS" / "FIRST" | planned |
