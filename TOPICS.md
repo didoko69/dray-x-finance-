@@ -5,7 +5,7 @@ Scandals / collapses / manias:
 - Silicon Valley Bank: the 48-hour bank run (2023) — USED 2026-11-28
 - Archegos: how one man lost $20 billion in two days (USED 2026-11-30)
 - Terra/Luna: the $40 billion crypto crash
-- Barings Bank: the trader who sank a 233-year-old bank
+- Barings Bank: the trader who sank a 233-year-old bank (USED 2026-12-01)
 - South Sea Bubble (1720)
 - John Law & the Mississippi Bubble
 - WorldCom: the $11 billion accounting fraud
