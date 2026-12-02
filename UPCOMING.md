@@ -1,5 +1,5 @@
 # Locked upcoming videos (Daniel makes these thumbnails himself in an external app)
-Each daily run: take the next row whose status is "planned" (by date). Use this topic and title (adjust wording only if research shows a number
+Each daily run: take the next row whose status is "planned" (by date). If PLANS.md has a plan for that slug, build from it. Use this topic and title (adjust wording only if research shows a number
 is wrong — then also tell Daniel in the email, because his thumbnail shows that number). The thumbnail's number must match the video.
 If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resize to 1280x720 JPEG < 2 MB, no edits) instead of tools/pro_thumb.py.
 
