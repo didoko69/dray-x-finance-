@@ -11,7 +11,7 @@ If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resiz
 | Mon 2026-11-30 | archegos | He Lost $20 Billion in 2 Days — The Archegos Story | "$20B" / "2 DAYS" | posted (Q_ANkktEdJI) |
 | Tue 2026-12-01 | barings | One Trader Secretly Destroyed a 233-Year-Old Bank | "ONE TRADER" / "BANK GONE" | posted (7wXSMreoBhQ) |
 | Wed 2026-12-02 | lottery | Why Lottery Winners Go Broke (And the 70% Myth) | "WON IT ALL" / "THEN BROKE" | posted (uEtL6qyrxCg) |
-| Thu 2026-12-03 | terra-luna | How $40 Billion Vanished in One Week (Terra Luna) | "$40B" / "ERASED" | planned |
+| Thu 2026-12-03 | terra-luna | How $40 Billion Vanished in One Week (Terra Luna) | "$40B" / "ERASED" | posted (J5oRUXRMTgM) |
 | Fri 2026-12-04 | ltcm | Nobel Prize Winners Nearly Broke Wall Street in 1998 | "NOBEL WINNERS" / "BROKE WALL ST" | planned |
 | Sat 2026-12-05 | mmm-nigeria | The Ponzi Scheme Millions of Nigerians Joined (MMM) | "MMM" / "MILLIONS JOINED" | planned |
 | Sun 2026-12-06 | inflation | Why Your Money Buys Less Every Year (Inflation Explained Simply) | "YOUR MONEY" / "SHRINKING" | planned |
