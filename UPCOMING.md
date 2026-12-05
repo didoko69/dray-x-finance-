@@ -13,7 +13,7 @@ If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resiz
 | Wed 2026-12-02 | lottery | Why Lottery Winners Go Broke (And the 70% Myth) | "WON IT ALL" / "THEN BROKE" | posted (uEtL6qyrxCg) |
 | Thu 2026-12-03 | terra-luna | How $40 Billion Vanished in One Week (Terra Luna) | "$40B" / "ERASED" | posted (J5oRUXRMTgM) |
 | Fri 2026-12-04 | ltcm | Nobel Prize Winners Nearly Broke Wall Street in 1998 | "NOBEL WINNERS" / "BROKE WALL ST" | posted (m5ijAiir8To) |
-| Sat 2026-12-05 | mmm-nigeria | The Ponzi Scheme Millions of Nigerians Joined (MMM) | "MMM" / "MILLIONS JOINED" | planned |
+| Sat 2026-12-05 | mmm-nigeria | The Ponzi Scheme Millions of Nigerians Joined (MMM) | "MMM" / "MILLIONS JOINED" | posted (vl-S1rAMzD4) |
 | Sun 2026-12-06 | inflation | Why Your Money Buys Less Every Year (Inflation Explained Simply) | "YOUR MONEY" / "SHRINKING" | planned |
 | Mon 2026-12-07 | worldcom | The $11 Billion Fraud Hidden in Plain Sight (WorldCom) | "$11B" / "HIDDEN" | planned |
 | Tue 2026-12-08 | ponzi | The Man Who Gave Ponzi Schemes Their Name | "PONZI" / "THE ORIGINAL" | planned |
