@@ -1,0 +1,1 @@
+{"shot": {"env": "street", "light": "red", "cam": [960, 540, 1, 1, 0, 0], "actors": [{"k": "pax", "v": 1, "x": 1380, "y": 1100, "s": 2.6, "p": "scared", "f": 1, "e": "fear"}]}, "big": "MMM", "line": "MILLIONS JOINED", "line_size": 110, "dim": 0.3, "sat": 1.0, "arrow": false, "big_size": 150}
