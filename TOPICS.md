@@ -1,4 +1,4 @@
-# Topic backlog (pick the first unused; mix ~5 scandals/collapses with ~2 personal-money explainers per week)
+# Topic backlog (pick the first unused; alternate one relatable/US-known story with one big collapse — 2026-12-06 review: lottery + crypto Shorts won, audience is 100% US)
 Scandals / collapses / manias:
 - Theranos: the $9 billion blood test that never worked — USED 2026-11-27
 - Long-Term Capital Management: when Nobel winners almost broke Wall Street — USED 2026-12-04
@@ -6,18 +6,18 @@ Scandals / collapses / manias:
 - Archegos: how one man lost $20 billion in two days (USED 2026-11-30)
 - Terra/Luna: the $40 billion crypto crash — USED 2026-12-03
 - Barings Bank: the trader who sank a 233-year-old bank (USED 2026-12-01)
+- Charles Ponzi: the original Ponzi scheme
+- Mt. Gox
+- OneCoin: the cryptoqueen who vanished
+- The 1929 crash & the Great Depression
+- Black Monday 1987
 - South Sea Bubble (1720)
 - John Law & the Mississippi Bubble
 - WorldCom: the $11 billion accounting fraud
-- Charles Ponzi: the original Ponzi scheme
-- OneCoin: the cryptoqueen who vanished
 - Evergrande: China's $300 billion property giant
 - Credit Suisse: how a 167-year-old bank collapsed (2023)
 - Greensill Capital
-- The 1929 crash & the Great Depression
-- Black Monday 1987
 - Zimbabwe hyperinflation / Weimar Germany hyperinflation
-- Mt. Gox
 - Kodak / Blockbuster / Nokia: giants that missed the future
 African money stories (less competition + home audience — research extra carefully, allegations as allegations):
 - MMM Nigeria: the Ponzi scheme millions of Nigerians joined (2016) — USED 2026-12-05
@@ -29,9 +29,9 @@ African money stories (less competition + home audience — research extra caref
 - How Dangote built Africa's biggest fortune (business story, no allegations unless sourced)
 Personal money explainers:
 - [USED 2026-11-29] Compound interest: why starting at 20 beats starting at 30
+- Buy now, pay later: the hidden cost
 - Inflation explained: why your money buys less every year
 - [USED 2026-12-02] Why lottery winners go broke
-- Buy now, pay later: the hidden cost
 - The 50/30/20 budget, explained with stickmen
 - Emergency fund: how much and why
 - Why the rich buy assets and the poor buy liabilities
