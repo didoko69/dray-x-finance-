@@ -1,5 +1,5 @@
 # Story check — inflation (STORY.md self-review)
-- Hook 9 — opens on the sourced June 2022 grocery jump (+12.2%, steepest since 1979), search question in first 20 s, 3 open questions on screen by ~0:35.
+- Hook 9 — first line is the June 2022 grocery jump (+12.2%, steepest since 1979); search question by ~0:18; 3 open questions on screen by ~0:30.
 - Curiosity 8 — chapter-end hooks (why aim for some inflation? / when does it run away?); October 2026 data gap as a surprise.
 - Human angle 8 — recurring typical-saver stickman clearly hypothetical; no invented individuals.
 - Clarity 9 — basket idea, leaky bucket analogy, real vs nominal, worked $ examples labelled as illustrations.

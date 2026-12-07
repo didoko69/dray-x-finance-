@@ -16,3 +16,16 @@ Nigeria
 - Nairametrics (Aug 17 2026): https://nairametrics.com/2026/08/17/nigerias-headline-inflation-falls-to-15-43-in-july-2026/ — July 2026 15.43% (July 2025 24.94%).
 Arithmetic (derived, labelled as illustration in video): 336.940/324.800 = 1.0374 → $100 of Sep-2025 goods cost $103.74; $100 cash at 3.7% a year for 10 yrs ≈ $69.5 purchasing power; at 2% for 20 yrs ≈ $67.3.
 Not used (unverified): Zimbabwe doubling time, bread/egg prices, 2016 CPI levels.
+
+## Re-check 2026-12-07 (before render)
+Confirmed:
+- https://www.bls.gov/news.release/cpi.htm (Oct 2026 release, Nov 10): 1-month SA +0.6% Sep, +0.4% Oct; no all-items 12-month change for Oct (Oct 2025 not collected); Sep 2026 index 336.940.
+- https://www.usinflationcalculator.com/inflation/us-cpi-sept-2026-inflation-hits-3-7-as-gas-prices-surge/100073364/ : Sep 12-month all 3.7, food 2.5, shelter 3.2, energy 20.4, gasoline 34.2.
+- https://www.bls.gov/news.release/archives/cpi_07132022.htm and https://www.nbcnewyork.com/news/national-international/us-inflation-consumer-prices-june/3772438/ (AP): June 2022 figures.
+- https://rebusinessonline.com/redfin-us-residential-asking-rents-up-14-1-percent-in-june/ : median asking rent $2,016, +14.1%.
+- https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent
+- https://en.wikipedia.org/wiki/Zimbabwean_one_hundred_trillion_dollar_note and https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe (79.6bn% monthly, bus fare)
+- https://www.cato.org/commentary/zimbabwe-inflates-again (Hanke: PPP; doubling every 24.7 hours)
+- https://au.news.yahoo.com/zimbabwes-old-quadrillions-worth-more-164252438.html (Reuters 2015: 40 US cents vs up to $35)
+- https://blueprint.ng/inflation-eased-to-14-06-in-october-2026-nbs/ and https://telegraph.ng/news/2026/11/16/nigerias-inflation-drops-to-14-06-in-october-nbs/ : Oct 2026 headline 14.06 (Oct 2025 18.97), food 19.13.
+Changed: Nigeria updated Aug -> Oct 2026; WEF claims (collector prices, 7 years foreign currency) removed because the page could not be re-read.

@@ -30,7 +30,7 @@ African money stories (less competition + home audience — research extra caref
 Personal money explainers:
 - [USED 2026-11-29] Compound interest: why starting at 20 beats starting at 30
 - Buy now, pay later: the hidden cost
-- Inflation explained: why your money buys less every year
+- [USED 2026-12-07] Inflation explained: why your money buys less every year
 - [USED 2026-12-02] Why lottery winners go broke
 - The 50/30/20 budget, explained with stickmen
 - Emergency fund: how much and why
