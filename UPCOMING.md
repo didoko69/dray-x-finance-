@@ -15,7 +15,7 @@ If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resiz
 | Fri 2026-12-04 | ltcm | Nobel Prize Winners Nearly Broke Wall Street in 1998 | "NOBEL WINNERS" / "BROKE WALL ST" | posted (m5ijAiir8To) |
 | Sat 2026-12-05 | mmm-nigeria | The Ponzi Scheme Millions of Nigerians Joined (MMM) | "MMM" / "MILLIONS JOINED" | posted (vl-S1rAMzD4) |
 | Sun 2026-12-06 | inflation | Why Your Money Buys Less Every Year (Inflation Explained Simply) | "YOUR MONEY" / "SHRINKING" | posted (NAITKCVLl4Q) |
-| Mon 2026-12-07 | worldcom | The $11 Billion Fraud Hidden in Plain Sight (WorldCom) | "$11B" / "HIDDEN" | planned |
+| Mon 2026-12-07 | worldcom | The $11 Billion Fraud Hidden in Plain Sight (WorldCom) | "$11B" / "HIDDEN" | posted (IPadjaJBe7M) |
 | Tue 2026-12-08 | ponzi | The Man Who Gave Ponzi Schemes Their Name | "PONZI" / "THE ORIGINAL" | planned |
 | Wed 2026-12-09 | credit-suisse | How a 167-Year-Old Bank Died in One Weekend (Credit Suisse) | "167 YEARS" / "ONE WEEKEND" | planned |
 | Thu 2026-12-10 | emergency-fund | How Much Emergency Money Do You Really Need? | "SAVE THIS" / "FIRST" | planned |
