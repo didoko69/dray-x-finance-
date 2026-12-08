@@ -13,7 +13,7 @@ Scandals / collapses / manias:
 - Black Monday 1987
 - South Sea Bubble (1720)
 - John Law & the Mississippi Bubble
-- WorldCom: the $11 billion accounting fraud
+- WorldCom: the $11 billion accounting fraud — USED 2026-12-08
 - Evergrande: China's $300 billion property giant
 - Credit Suisse: how a 167-year-old bank collapsed (2023)
 - Greensill Capital
