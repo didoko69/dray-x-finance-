@@ -6,7 +6,7 @@ Scandals / collapses / manias:
 - Archegos: how one man lost $20 billion in two days (USED 2026-11-30)
 - Terra/Luna: the $40 billion crypto crash — USED 2026-12-03
 - Barings Bank: the trader who sank a 233-year-old bank (USED 2026-12-01)
-- Charles Ponzi: the original Ponzi scheme
+- Charles Ponzi: the original Ponzi scheme — USED 2026-12-09
 - Mt. Gox
 - OneCoin: the cryptoqueen who vanished
 - The 1929 crash & the Great Depression
