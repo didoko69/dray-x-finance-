@@ -15,7 +15,7 @@ Scandals / collapses / manias:
 - John Law & the Mississippi Bubble
 - WorldCom: the $11 billion accounting fraud — USED 2026-12-08
 - Evergrande: China's $300 billion property giant
-- Credit Suisse: how a 167-year-old bank collapsed (2023)
+- Credit Suisse: how a 167-year-old bank collapsed (2023) — USED 2026-12-10
 - Greensill Capital
 - Zimbabwe hyperinflation / Weimar Germany hyperinflation
 - Kodak / Blockbuster / Nokia: giants that missed the future
