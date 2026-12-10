@@ -17,7 +17,7 @@ If thumbs/<slug>.jpg (or .png) exists, that is Daniel's thumbnail: use it (resiz
 | Sun 2026-12-06 | inflation | Why Your Money Buys Less Every Year (Inflation Explained Simply) | "YOUR MONEY" / "SHRINKING" | posted (NAITKCVLl4Q) |
 | Mon 2026-12-07 | worldcom | The $11 Billion Fraud Hidden in Plain Sight (WorldCom) | "$11B" / "HIDDEN" | posted (IPadjaJBe7M) |
 | Tue 2026-12-08 | ponzi | The Man Who Gave Ponzi Schemes Their Name | "PONZI" / "THE ORIGINAL" | posted (jXov7-jKsM4) |
-| Wed 2026-12-09 | credit-suisse | How a 167-Year-Old Bank Died in One Weekend (Credit Suisse) | "167 YEARS" / "ONE WEEKEND" | planned |
+| Wed 2026-12-09 | credit-suisse | How a 167-Year-Old Bank Died in One Weekend (Credit Suisse) | "167 YEARS" / "ONE WEEKEND" | posted (czruWuRbejM) |
 | Thu 2026-12-10 | emergency-fund | How Much Emergency Money Do You Really Need? | "SAVE THIS" / "FIRST" | planned |
 | Fri 2026-12-11 | mt-gox | 850,000 Bitcoins Vanished — The Mt. Gox Story | "850,000 BTC" / "GONE" | planned |
 | Sat 2026-12-12 | bnpl | Buy Now, Pay Later: The Catch in 4 Easy Payments | "4 EASY PAYMENTS" / "THE CATCH" | planned |
