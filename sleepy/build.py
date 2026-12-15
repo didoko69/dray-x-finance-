@@ -6,7 +6,7 @@ episode_dir/script.json:
  "chapters": [{"title": "...", "scene": {scene spec}, "text": "paragraphs of narration..."}]}
 Outputs in episode_dir/out/: video.mp4 (720p, small), thumbnail.jpg, package.json
 """
-import sys, os, json, re, subprocess, math
+import sys, os, json, re, subprocess, math, glob
 import numpy as np, soundfile as sf, cv2
 from PIL import Image, ImageDraw, ImageFont
 
@@ -80,6 +80,12 @@ def text_img(base, lines, out, sizes=(96, 60), y0=None, color=(240, 214, 160)):
     im.save(out, quality=92)
 
 
+def cover(src, dst, W=1280, H=720):
+    im = Image.open(src).convert("RGB"); w, h = im.size; sc = max(W / w, H / h)
+    im = im.resize((int(w * sc + 0.5), int(h * sc + 0.5)), Image.LANCZOS); w, h = im.size
+    im.crop(((w - W) // 2, (h - H) // 2, (w - W) // 2 + W, (h - H) // 2 + H)).save(dst, quality=90)
+
+
 def ts(sec):
     sec = int(sec); h, m, s = sec // 3600, sec % 3600 // 60, sec % 60
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
@@ -98,12 +104,19 @@ def main(ep):
         wav = os.path.join(work, f"ch{i:02d}.wav")
         dur = tts_chapter(k, ch["text"], wav)
         print(f"chapter {i+1}/{len(S['chapters'])}: {dur/60:.1f} min", flush=True)
-        img = os.path.join(work, f"sc{i:02d}.jpg"); scenes.draw(ch["scene"], img)
+        # real images (Google Flow) if present: images/ch<i>_<k>.jpg (i from 1); else a procedural scene
+        imgs = sorted(glob.glob(os.path.join(ep, "images", f"ch{i+1}_*.jp*g")) + glob.glob(os.path.join(ep, "images", f"ch{i+1}_*.png")))
+        fitted = []
+        for k, src in enumerate(imgs):
+            dst = os.path.join(work, f"im{i:02d}_{k:02d}.jpg"); cover(src, dst); fitted.append(dst)
+        if not fitted:
+            img = os.path.join(work, f"sc{i:02d}.jpg"); scenes.draw(ch["scene"], img); fitted = [img]
+        img = fitted[0]
         card = os.path.join(work, f"card{i:02d}.jpg")
         lines = [S["title"].upper(), ch["title"]] if i == 0 else [ch["title"]]
         text_img(img, lines, card, sizes=(84, 54) if i == 0 else (64,))
         starts.append(t)
-        segs.append((img, card, dur + gap, wav))
+        segs.append((fitted, card, dur + gap, wav))
         t += dur + gap
 
     # audio: voice track with gaps, plus looped bed underneath
@@ -123,21 +136,35 @@ def main(ep):
 
     # video: per chapter a title card (8 s) then the plain scene; fades between chapters; 12 fps still-image encode
     lst = os.path.join(work, "list.txt"); lines = []
-    for i, (img, card, d, _) in enumerate(segs):
+    for i, (imgs, card, d, _) in enumerate(segs):
         d += 1.5 if i == 0 else 0
-        seg = os.path.join(work, f"seg{i:02d}.mp4")
-        run(f'ffmpeg -y -loop 1 -t 8 -i {card} -loop 1 -t {d-6:.2f} -i {img} -filter_complex '
-            f'"[0:v][1:v]xfade=transition=fade:duration=2:offset=6,fade=t=in:st=0:d=2,fade=t=out:st={d-2:.2f}:d=2,format=yuv420p[v]" '
-            f'-map "[v]" -r 12 -c:v libx264 -preset veryfast -tune stillimage -crf 30 -g 240 {seg}')
-        lines.append(f"file '{seg}'")
+        imgs = imgs[:max(1, int(d // 40))]   # each image at least ~40 s
+        n = len(imgs); per = d / n
+        for k, img in enumerate(imgs):
+            seg = os.path.join(work, f"seg{i:02d}_{k:02d}.mp4")
+            if k == 0:   # chapter card (8 s) dissolving into the first image
+                run(f'ffmpeg -y -loop 1 -t 8 -i {card} -loop 1 -t {per-6:.2f} -i {img} -filter_complex '
+                    f'"[0:v][1:v]xfade=transition=fade:duration=2:offset=6,fade=t=in:st=0:d=2,fade=t=out:st={per-2:.2f}:d=2,format=yuv420p[v]" '
+                    f'-map "[v]" -r 12 -c:v libx264 -preset veryfast -tune stillimage -crf 30 -g 240 {seg}')
+            else:
+                run(f'ffmpeg -y -loop 1 -t {per:.2f} -i {img} -vf "fade=t=in:st=0:d=2,fade=t=out:st={per-2:.2f}:d=2,format=yuv420p" '
+                    f'-r 12 -c:v libx264 -preset veryfast -tune stillimage -crf 30 -g 240 {seg}')
+            lines.append(f"file '{seg}'")
     open(lst, "w").write("\n".join(lines))
     vid = os.path.join(work, "video_noaudio.mp4")
     run(f"ffmpeg -y -f concat -safe 0 -i {lst} -c copy {vid}")
     run(f"ffmpeg -y -i {vid} -i {mixf} -c:v copy -c:a copy -shortest -movflags +faststart {os.path.join(out, 'video.mp4')}")
 
     # thumbnail
-    th = os.path.join(work, "thumb_scene.jpg"); scenes.draw(S.get("thumb_scene", S["chapters"][0]["scene"]), th)
-    text_img(th, S["thumb"], os.path.join(out, "thumbnail.jpg"), sizes=(130, 78), y0=200)
+    own = [p for p in glob.glob(os.path.join(ep, "thumbnail.*")) if p.lower().endswith((".jpg", ".jpeg", ".png"))]
+    if own:      # Daniel's own thumbnail
+        cover(own[0], os.path.join(out, "thumbnail.jpg"))
+    else:
+        th = os.path.join(work, "thumb_scene.jpg")
+        first = segs[0][0][0] if glob.glob(os.path.join(ep, "images", "*")) else None
+        if first: cover(first, th)
+        else: scenes.draw(S.get("thumb_scene", S["chapters"][0]["scene"]), th)
+        text_img(th, S["thumb"], os.path.join(out, "thumbnail.jpg"), sizes=(130, 78), y0=200)
 
     chapters = "\n".join(f"{ts(s if i else 0)} {c['title']}" for i, (s, c) in enumerate(zip(starts, S["chapters"])))
     desc = (S["description_intro"].strip() + "\n\n" + chapters +
