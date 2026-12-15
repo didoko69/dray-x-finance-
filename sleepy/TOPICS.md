@@ -1,0 +1,21 @@
+# Topic backlog (top-down; mix eras and places)
+- A day in a medieval English village (1300s)
+- Life in ancient Rome: one ordinary day in the city
+- A Viking family through winter (Norway, 900s)
+- Building the pyramids: life in the workers' village at Giza
+- A night in Victorian London (1880s)
+- Life in Edo-period Japan: an ordinary townsperson's day
+- Timbuktu under the Mali Empire: scholars and salt caravans
+- A sailor's life on an 18th-century sailing ship
+- Ancient Athens: a citizen's day in the 5th century BC
+- Life in a medieval monastery
+- A Silk Road caravan crossing the desert
+- The Kingdom of Benin: life in Benin City in the 1500s
+- A lighthouse keeper's year in the 1800s
+- Life in Tenochtitlan, capital of the Aztecs
+- A day in Ming dynasty Beijing
+- A Roman soldier on Hadrian's Wall
+- Life on the Oregon Trail (1840s)
+- A peasant's year in medieval France
+- Ancient Egypt: a scribe's life in Thebes
+- A night in Baghdad's House of Wisdom era (800s)

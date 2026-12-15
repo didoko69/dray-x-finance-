@@ -6,3 +6,5 @@ tts
 work
 out
 make.log
+sleepy/episodes/*/work/
+sleepy/episodes/*/out/
