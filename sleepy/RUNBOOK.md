@@ -7,7 +7,7 @@ soft rain + drone bed, chapter cards. 55–70 min per video, 3 videos a week (Mo
 ## Steps
 1. Setup (repo root /home/claude/dray-x-finance-): `bash tools/setup.sh` (kokoro models) and
    `pip install --break-system-packages -q cairocffi opencv-python-headless`.
-2. Topic: if sleepy/plans/ has a plan whose slug is not in sleepy/EPISODES.md, take the earliest (it has the chapter list and matching Google Flow images in sleepy/episodes/<slug>/images/ch<N>_<k>.jpg, and maybe Daniel's thumbnail sleepy/episodes/<slug>/thumbnail.jpg). Use its chapters IN THAT ORDER so the images match. Otherwise: first line of sleepy/TOPICS.md not in EPISODES.md.
+2. Topic: if sleepy/plans/ has a plan whose slug is not in sleepy/EPISODES.md, take the lowest-numbered file (it has the chapter list and matching Google Flow images in sleepy/episodes/<slug>/images/ch<N>_<k>.jpg, and maybe Daniel's thumbnail sleepy/episodes/<slug>/thumbnail.jpg). Use its chapters IN THAT ORDER so the images match. Otherwise: first line of sleepy/TOPICS.md not in EPISODES.md.
 3. RESEARCH (required): WebSearch/WebFetch 3+ reputable sources (encyclopedias, museums, universities, major history sites).
    Save sleepy/episodes/<slug>/sources.md. Only state things the sources support; say "historians think" / "probably" for uncertain parts.
 4. SCRIPT: write sleepy/episodes/<slug>/script.json (see build.py docstring). Rules (STYLE below). 6,500–8,500 words in 8–12 chapters (≈55–70 min).
