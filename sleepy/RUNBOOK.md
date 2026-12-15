@@ -7,7 +7,7 @@ soft rain + drone bed, chapter cards. 55–70 min per video, 3 videos a week (Mo
 ## Steps
 1. Setup (repo root /home/claude/dray-x-finance-): `bash tools/setup.sh` (kokoro models) and
    `pip install --break-system-packages -q cairocffi opencv-python-headless`.
-2. Topic: if sleepy/plans/ has a plan whose slug is not in sleepy/EPISODES.md, take the lowest-numbered file (it has the chapter list and matching Google Flow images in sleepy/episodes/<slug>/images/ch<N>_<k>.jpg, and maybe Daniel's thumbnail sleepy/episodes/<slug>/thumbnail.jpg). Use its chapters IN THAT ORDER so the images match. Otherwise: first line of sleepy/TOPICS.md not in EPISODES.md.
+2. Topic: if sleepy/plans/ has a plan whose slug is not in sleepy/EPISODES.md, take the lowest-numbered file (it has the chapter list and maybe matching images in sleepy/episodes/<slug>/images/ch<N>_<k>.jpg, and maybe Daniel's thumbnail sleepy/episodes/<slug>/thumbnail.jpg). Use its chapters IN THAT ORDER so the images match. Otherwise: first line of sleepy/TOPICS.md not in EPISODES.md, and give every chapter a rich, varied scene spec (sky, layers, moon/stars/fog) so build.py draws the visuals itself. Daniel decided (Dec 15) that videos are made fully by Claude — no Flow/Gemini image step.
 3. RESEARCH (required): WebSearch/WebFetch 3+ reputable sources (encyclopedias, museums, universities, major history sites).
    Save sleepy/episodes/<slug>/sources.md. Only state things the sources support; say "historians think" / "probably" for uncertain parts.
 4. SCRIPT: write sleepy/episodes/<slug>/script.json (see build.py docstring). Rules (STYLE below). 6,500–8,500 words in 8–12 chapters (≈55–70 min).
@@ -48,5 +48,5 @@ bedtime history, calm narration, fall asleep fast, <era>, <place>, ancient histo
 - YouTube Partner Program from 2027-02-01: 1,000 subs + 8,000 watch hours/365 days. Long, calm videos that people play to sleep are the route.
 - Danger: YouTube's inauthentic-content policy demonetized long sleep compilations with static/AI visuals that look interchangeable (Sept 2026),
   and channels with synthetic narration + templated thumbnails + inhuman upload pace (Jan 2026). So EVERY video must be clearly its own work:
-  fresh research and script, its own set of images (Google Flow, made per video), its own thumbnail, distinct title — never a template swap.
+  fresh research and script, its own scenes (drawn by scenes.py from each chapter's scene spec; use images/ only if they already exist — never wait for or request external images), its own thumbnail, distinct title — never a template swap.
 - Few, high-effort videos beat volume: 3 per week, well researched, strong calm opening, consistent look.
