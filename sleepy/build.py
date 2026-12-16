@@ -92,6 +92,7 @@ def ts(sec):
 
 
 def main(ep):
+    ep = os.path.abspath(ep)
     S = json.load(open(os.path.join(ep, "script.json")))
     work = os.path.join(ep, "work"); out = os.path.join(ep, "out")
     os.makedirs(work, exist_ok=True); os.makedirs(out, exist_ok=True)
@@ -107,8 +108,8 @@ def main(ep):
         # real images (Google Flow) if present: images/ch<i>_<k>.jpg (i from 1); else a procedural scene
         imgs = sorted(glob.glob(os.path.join(ep, "images", f"ch{i+1}_*.jp*g")) + glob.glob(os.path.join(ep, "images", f"ch{i+1}_*.png")))
         fitted = []
-        for k, src in enumerate(imgs):
-            dst = os.path.join(work, f"im{i:02d}_{k:02d}.jpg"); cover(src, dst); fitted.append(dst)
+        for n, src in enumerate(imgs):
+            dst = os.path.join(work, f"im{i:02d}_{n:02d}.jpg"); cover(src, dst); fitted.append(dst)
         if not fitted:
             img = os.path.join(work, f"sc{i:02d}.jpg"); scenes.draw(ch["scene"], img); fitted = [img]
         img = fitted[0]
@@ -169,7 +170,7 @@ def main(ep):
     chapters = "\n".join(f"{ts(s if i else 0)} {c['title']}" for i, (s, c) in enumerate(zip(starts, S["chapters"])))
     desc = (S["description_intro"].strip() + "\n\n" + chapters +
             "\n\nRelax, dim the lights and drift off to calm, carefully researched stories from history. "
-            "New sleep stories every day on Sleepy History Hour.\n\n#historyforsleep #sleepstory #boringhistory")
+            "New sleep stories every week on Sleepy History Hour.\n\n#historyforsleep #sleepstory #boringhistory")
     pkg = {"title": S["title_full"] if "title_full" in S else S["title"], "description": desc, "tags": S.get("tags", []),
            "duration_min": round(total / 60, 1)}
     json.dump(pkg, open(os.path.join(out, "package.json"), "w"), indent=1)
