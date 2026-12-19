@@ -5,3 +5,7 @@ Automated daily pipeline for Daniel's YouTube channel "Dray x finance" (2D stick
 - Thumbnails: THUMBNAILS.md (tools/pro_thumb.py with episodes/<slug>/pro_thumb.json — required for every video).
 - Accuracy first: never invent numbers, dates or quotes. Allegations stay allegations.
 - Only light files (720p). Never commit work/, out/, tts/.
+
+## Other channels in this repo
+- humancode/ = "Human Code Psychology" (psychology long-form, channel UCswWMfbvoOHIgZdut4ouf2g). Daily run: humancode/RUNBOOK.md. Never mix its Zapier connection with the others.
+- sleepy/ = Sleepy History Hour (sleepy/RUNBOOK.md).
