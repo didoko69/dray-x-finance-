@@ -64,9 +64,12 @@ BEATS = [
  # GOOD NEWS
  ("And here's some good news. Across the twentieth century, average IQ scores rose by around three points every ten years. It's called the Flynn effect.", "flynn", {}),
  ("Better schooling, better nutrition, and a more complex daily life probably all played a part. Intelligence isn't only something you're born with. A lot of it is how you train your mind.", "brain_gym", {}),
+ ("So if you remember one thing from this video, make it this. Your level is not fixed. It's a habit of thinking, and habits can be built.", "big_text", {"lines": ["YOUR LEVEL", "IS NOT FIXED."], "hl": 1}),
  # QUIZ
  ("Quick test. Someone reads ten books about money, but still has no savings. Which level are they stuck on?", "quiz_lvl", {"lines": ["Read 10 money books", "Knows all the rules", "Still has no savings"]}),
  ("Level three. They know it, but they don't apply it.", "quiz_lvl_answer", {"n": 3, "name": "APPLYING", "why": "KNOWS IT · DOESN'T APPLY IT"}),
+ ("One more. Someone hears a shocking rumor, checks three different sources, and finds out it was false, before sharing it with anyone. Which level?", "quiz_lvl", {"lines": ["Hears a shocking rumor", "Checks 3 sources", "Doesn't share it"]}),
+ ("Level five. They questioned it before believing it.", "quiz_lvl_answer", {"n": 5, "name": "QUESTIONING", "why": "CHECKED BEFORE BELIEVING"}),
  # OUTRO
  ("So, which level are you on right now? Maybe one, remembering everything. Maybe six, catching your own mind in the act. Or maybe you're on your way to ten.", "stairs", {"mode": "outro"}),
  ("Comment your level below. And subscribe, because every day, we decode a new part of the human mind.", "subscribe", {"msg": "I'm on level ___"}),
