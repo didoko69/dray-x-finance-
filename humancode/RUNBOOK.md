@@ -57,7 +57,7 @@ Repo folder: /home/claude/dray-x-finance-/humancode (Dray x finance itself is pa
    Upload from the commit-SHA raw URL (https://raw.githubusercontent.com/didoko69/dray-x-finance-/<sha>/video.mp4) and check it returns 200.
 10. UPLOAD: Zapier YouTube upload_video with connection 02601103-e2ec-8fed-94f8-62e8477ca062: title, description, tags, video URL, thumbnail URL,
    privacy_status public, category_id 27, made_for_kids false, default_language en, notify_subscribers FALSE (Daniel's rule: the old subscribers are an Urdu Shorts audience — never notify them; let YouTube find the new audience). Keep the 33 old Urdu videos private; never make them public again.
-   Verify the response channelId == UCswWMfbvoOHIgZdut4ouf2g. If the thumbnail failed, upload_video_thumbnail once.
+   Verify the response channelId == UCswWMfbvoOHIgZdut4ouf2g. ALWAYS run upload_video_thumbnail (video_id + the same thumbnail URL) right after the upload, even if the upload response lists thumbnails — upload_video alone left the 2026-12-20 video on the auto-frame.
    After any error, list the channel's latest videos before retrying — never upload twice. Retry at most once.
    AI disclosure: the voice is synthetic; set "contains synthetic media" if the action offers it, otherwise mention in the email that Daniel
    should tick "Altered or synthetic content" in Studio.
