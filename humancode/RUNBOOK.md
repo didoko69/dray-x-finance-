@@ -24,7 +24,11 @@ Repo folder: /home/claude/dray-x-finance-/humancode (Dray x finance itself is pa
 4. If the row is **build**: RESEARCH first (WebSearch/WebFetch, 3+ reputable sources: university/psychology org/journal/encyclopedia).
    Save humancode/episodes/<slug>/sources.md. Never invent studies, numbers, names or quotes. Hedge contested findings
    ("researchers still debate…"). No diagnosing the viewer; add "only a professional can diagnose" if you name disorders.
-5. SCRIPT: write humancode/episodes/<slug>/beats.py (same structure as episodes/d01-every-level-of-intelligence/beats.py):
+5. SCRIPT: write humancode/episodes/<slug>/beats.py (same structure as episodes/d01-every-level-of-intelligence/beats.py).
+   MODEL SCRIPT = episodes/v1-every-level-of-discipline/beats.py — Daniel's favorite. Read it first and copy its STYLE (not its words):
+   a 2 AM-style relatable scene in the first line, "you're not X, you're Y", a numbered ladder ("most people never get past level three"),
+   "You'll know you're here if…", everyday examples the viewer has lived. For "X vs Y" and "Every ___ Explained" topics, still structure
+   them as a ranked ladder of rounds/levels with the same voice and the same "which one are you?" feeling.
    - 1,150–1,300 spoken words (that is ~8.3–9.5 min at speed 0.93 — check with the word count, add beats if short).
    - HOOK (first 30 s): a relatable scene or surprising contrast, "you're not X, you're Y", then a promise and an open loop ("level ten is not what you think").
    - Each level/round: a card beat, then 2–4 beats with RELATABLE everyday examples and one "You'll know you're here if…" line.
