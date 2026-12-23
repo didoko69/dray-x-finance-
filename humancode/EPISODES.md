@@ -3,3 +3,4 @@ date | id | title | video id | length
 2026-12-20 | v1 | Every Level of Discipline (Which One Are You?) | Rbh8FEVQG2Y | 8:17
 2026-12-21 | v2 | Psychopath vs Sociopath: The Calm One Is Worse | J5x1YAQqbUw | 8:19
 2026-12-22 | d01 | Every Level of Intelligence (IQ 70 to IQ 200) | 8d4YA-d7Wn0 | 8:12
+2026-12-23 | d02 | Introvert vs Extrovert vs Ambivert: Which One Are You? | 5QjKA4XHJyo | 8:18
