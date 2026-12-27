@@ -6,3 +6,4 @@ date | id | title | video id | length
 2026-12-23 | d02 | Introvert vs Extrovert vs Ambivert: Which One Are You? | 5QjKA4XHJyo | 8:18
 2026-12-24 | d03 | Every Brain Glitch That Fools You (Your Brain Is Lying) | -UmgmdkbuR0 | 8:38
 2026-12-26 | d04 | Every Manipulation Tactic Explained (They're Controlling You) | KgpGEaA-QO8 | 8:56 (built 12-25, uploaded 12-26 after Zapier 429 throttle; no chapters in description)
+2026-12-27 | d05 | Narcissist vs Psychopath: Who Is More Dangerous? | qlKa_GfjCDA | built 12-26, uploaded 12-27 morning after evening 429 throttle
