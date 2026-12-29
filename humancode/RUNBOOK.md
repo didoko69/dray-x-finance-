@@ -59,7 +59,10 @@ Repo folder: /home/claude/dray-x-finance-/humancode (Dray x finance itself is pa
    cp <final.mp4> video.mp4 && cp <thumb 1280x720 jpg> thumbnail.jpg && git add -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "media <id>"
    git remote add origin https://github.com/didoko69/dray-x-finance- && git push -q -f origin media-humancode
    Upload from the commit-SHA raw URL (https://raw.githubusercontent.com/didoko69/dray-x-finance-/<sha>/video.mp4) and check it returns 200.
-10. UPLOAD: Zapier YouTube upload_video with connection 02601103-e2ec-8fed-94f8-62e8477ca062: title, description, tags, video URL, thumbnail URL,
+10. UPLOAD: Zapier YouTube upload_video with connection 02601103-e2ec-8fed-94f8-62e8477ca062 — call it through
+   `execute_zapier_write_action` (selected_api YouTubeV4CLIAPI, action upload_video, connection_id 02601103-e2ec-8fed-94f8-62e8477ca062).
+   NEVER use the direct `youtube_upload_video` / `youtube_update_video_thumbnail` tools: they run on the DEFAULT connection (Divine 0215c091…),
+   which put the 2026-12-29 upload on the wrong channel. Thumbnail: action upload_video_thumbnail, same connection_id. Fields: title, description, tags, video URL, thumbnail URL,
    privacy_status public, category_id 27, made_for_kids false, default_language en, notify_subscribers FALSE (Daniel's rule: the old subscribers are an Urdu Shorts audience — never notify them; let YouTube find the new audience). Keep the 33 old Urdu videos private; never make them public again.
    Verify the response channelId == UCswWMfbvoOHIgZdut4ouf2g. ALWAYS run upload_video_thumbnail (video_id + the same thumbnail URL) right after the upload, even if the upload response lists thumbnails — upload_video alone left the 2026-12-20 video on the auto-frame.
    After any error, list the channel's latest videos before retrying — never upload twice. Retry at most once.
