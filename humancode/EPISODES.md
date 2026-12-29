@@ -7,3 +7,4 @@ date | id | title | video id | length
 2026-12-24 | d03 | Every Brain Glitch That Fools You (Your Brain Is Lying) | -UmgmdkbuR0 | 8:38
 2026-12-26 | d04 | Every Manipulation Tactic Explained (They're Controlling You) | KgpGEaA-QO8 | 8:56 (built 12-25, uploaded 12-26 after Zapier 429 throttle; no chapters in description)
 2026-12-27 | d05 | Narcissist vs Psychopath: Who Is More Dangerous? | qlKa_GfjCDA | built 12-26, uploaded 12-27 morning after evening 429 throttle
+2026-12-29 | d06 | Every Level of Confidence | jMs38m6l8zE | 8:28, built 12-27, uploaded 12-29 via YouTube Studio in Daniel's Chrome (Zapier throttled; 2-Step Verification turned on by Daniel), Day06 thumb, notify off
