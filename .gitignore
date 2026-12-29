@@ -8,3 +8,4 @@ out
 make.log
 sleepy/episodes/*/work/
 sleepy/episodes/*/out/
+humancode/episodes/*/*.log
