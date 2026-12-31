@@ -29,6 +29,14 @@ Take the FIRST row whose id is not in EPISODES.md. One video per day.
 | d20 | build | Night Owl vs Early Bird: Which One Are You? | thumbs/Day20.jpg | d20-night-owl-vs-early-bird |
 | d21 | build | Every Level of Loneliness | thumbs/Day21.jpg | d21-every-level-of-loneliness |
 | d22 | build | Every Level of Mental Toughness | thumbs/Day22.jpg | d22-every-level-of-mental-toughness |
+| d23 | build | Psychology of People Who Sleep With Their Phone Next to Them | thumbs/Day23.jpg | d23-sleep-with-phone |
+| d24 | build | How to Make People Like You Instantly, According to Psychology | thumbs/Day24.jpg | d24-make-people-like-you |
+| d25 | build | Every Feeling You Thought Only You Had, Explained | thumbs/Day25.jpg | d25-every-feeling-explained |
+| d26 | build | Psychology of People Who Go Quiet When They're Angry | thumbs/Day26.jpg | d26-quiet-when-angry |
+| d27 | build | How to Read Anyone Instantly (Psychology Explains) | thumbs/Day27.jpg | d27-read-anyone |
+| d28 | build | Learn Anything So Fast It Feels Unfair (Psychology of Learning) | thumbs/Day28.jpg | d28-learn-anything-fast |
+| d29 | build | Psychology of People Who Talk to Themselves | thumbs/Day29.jpg | d29-talk-to-themselves |
+| d30 | build | Why You Fall for People Who Don't Want You, According to Psychology | thumbs/Day30.jpg | d30-fall-for-unavailable |
 
 Thumbnails: Day09–Day22 are Daniel's new stick-man Flow thumbnails (received 2026-12-31). Use them as they are. If a row has no thumbnail file when its day comes, email Daniel and build a pro_thumb.py thumbnail.
 When only 3 "build" rows are left without EPISODES entries, add to the email: "Thumbnails are running out — please send the next batch."

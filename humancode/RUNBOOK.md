@@ -12,6 +12,9 @@ Repo folder: /home/claude/dray-x-finance-/humancode (Dray x finance itself is pa
 - Email: Zapier Gmail to didoko289@gmail.com.
 - Hosting: orphan branch `media-humancode` of didoko69/dray-x-finance- (force-push each run). Ready videos: branch `humancode-ready`.
 
+## Growth rules
+Read humancode/GROWTH.md before writing each script and title: it lists why views are low and the title/topic patterns that are working for growing channels in this niche.
+
 ## Steps
 1. Setup (repo root): `bash tools/setup.sh` then `pip install --break-system-packages -q cairocffi`.
    Kokoro: `export KOKORO_MODEL=$PWD/tts/kokoro.onnx KOKORO_VOICES=$PWD/tts/voices.bin`.
