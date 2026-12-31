@@ -9,3 +9,4 @@ make.log
 sleepy/episodes/*/work/
 sleepy/episodes/*/out/
 humancode/episodes/*/*.log
+humancode/episodes/*/final.mp4
