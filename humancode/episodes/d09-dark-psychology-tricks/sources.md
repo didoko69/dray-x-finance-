@@ -1,0 +1,12 @@
+# d09 — Dark Psychology Tricks Used on You Every Day — sources (checked 2026-12-31)
+
+- Price endings ($44 / $49 / $54 catalog; $49 sold significantly more, $44 ≈ $54): Chicago Booth Review, "Yours for only $19.99" (1999) https://www.chicagobooth.edu/review/yours-only-1999 ; Anderson & Simester (2003), Quantitative Marketing and Economics, abstract https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/
+- Decoy effect: described in general terms only (no figures). Popcorn/menu examples are illustrations, not study data.
+- Attribute framing (75% lean vs 25% fat; effect smaller after tasting): Levin & Gaeth (1988), J. Consumer Research 15(3) https://iro.uiowa.edu/esploro/outputs/journalArticle/How-Consumers-are-Affected-by-the/9984963239602771
+- Hotel towels (35.1% → 44.1% with "join your fellow guests" norm): ScienceDaily on Goldstein, Cialdini & Griskevicius (2008) https://www.sciencedaily.com/releases/2008/08/080822160338.htm
+- Defaults, online organ-donor experiment (opt-out 82%, neutral 79%, opt-in 42%): AMA Journal of Ethics summary of Johnson & Goldstein https://journalofethics.ama-assn.org/article/does-how-we-ask-organs-determine-whether-people-decide-donate/2005-09
+- Endowment effect mugs (sellers ≈ $7, buyers ≈ $3): https://en.wikipedia.org/wiki/Endowment_effect (Kahneman, Knetsch & Thaler 1990)
+- Dark patterns (hard-to-cancel subscriptions, items sneaked into carts; FTC 2022): https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers . "Confirmshaming" = common designer term (not attributed to FTC in script).
+- Variable rewards / Skinner pigeons; Loren Brichter: "Pull-to-refresh is addictive. Twitter is addictive. These are not good things." (Guardian 2017, quoted in) https://www.popsci.com/smartphone-gadget-addiction
+- Mimicry & tips (Dutch waitress repeated orders literally; bigger tips; "almost doubled" per a news report): van Baaren et al. (2003) JESP abstract https://stafforini.com/works/van-baaren-2003-mimicry-money-behavioral/ ; report https://www.loosewireblog.com/2003/07/news_copy_the_c.html
+- Sunk cost (ski trip: 54% chose the $100 less-enjoyable trip; theater full-price buyers used more tickets in first half of season): Arkes & Blumer (1985) https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf

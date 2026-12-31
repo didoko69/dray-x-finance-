@@ -10,3 +10,4 @@ date | id | title | video id | length
 2026-12-29 | d06 | Every Level of Confidence | jMs38m6l8zE | 8:28, built 12-27, uploaded 12-29 via YouTube Studio in Daniel's Chrome (Zapier throttled; 2-Step Verification turned on by Daniel), Day06 thumb, notify off
 2026-12-29 | d07 | IQ vs EQ: Which One Actually Wins? | WFtTMy0so3U | 8:18, Day07 thumb, notify off (a first upload by mistake went to the default Zapier YouTube connection/other channel as K7qVRhjfDX4 and was set to private)
 2026-12-30 | d08 | Every Level of Focus (Distracted to Locked In) | L8mMGSu3rz8 | 8:27, Day08 thumb, notify off
+2026-12-31 | d09 | Dark Psychology Tricks Used on You Every Day | lwovj-S6rpQ | 8:36, Day09 thumb, notify off
