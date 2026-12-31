@@ -2,7 +2,7 @@
 Channel: "human code psychology" (handle @usmanislam-b2b, being renamed), channel id **UCswWMfbvoOHIgZdut4ouf2g**.
 Owner: Daniel (Nigeria). He handed full control to Claude; he does NOT review before posting, so you are the quality gate.
 Niche: psychology / human behaviour, modelled on Decoded Minds (@decodedmindsss): "Every Level of ___", "X vs Y", "Every ___ Explained".
-Format: 8–9.5 min 16:9 1080p narrated motion-graphics video. 3D-look white characters on a dark navy stage, gold accents,
+Format: 8–9.5 min 16:9 1080p narrated motion-graphics video. STICK-MAN characters (person() in engine/gfx.py: round white head, thick black outline, thin outlined limbs, expressive brows — same look as the thumbnails) on a dark navy stage, gold accents,
 a motion graphic for EVERY line (never text-only for long), camera push/pan, sound effects, soft music, subtitles, end screen.
 Repo folder: /home/claude/dray-x-finance-/humancode (Dray x finance itself is paused — never upload there).
 

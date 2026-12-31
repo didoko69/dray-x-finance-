@@ -170,15 +170,20 @@ def thought(cr, x, y, w, h, fx, fy, a=1.0):
 
 
 # ---------- person ----------
+OUTLINE = (0.03, 0.03, 0.05)
+
+
 def person(cr, x, y, s=1.0, la=20, ra=-20, le=None, re=None, ll=12, rl=-12, lean=0,
            face="neutral", col=WHITE, a=1.0, look=0, sit=False, head_only=False, lw=None):
-    """3D-look character. x,y = feet position. angles in degrees from straight down (positive = to the left on screen)."""
+    """Stick-man character (matches the channel thumbnails): big round white head with a thick black outline,
+    thin white limbs with black outlines, expressive brows. x,y = feet position.
+    angles in degrees from straight down (positive = to the left on screen). Returns head centre."""
     cr.save()
     cr.translate(x, y); cr.scale(s, s)
     cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND)
-    lw = lw or 20
-    hip = (0, -80) if not sit else (0, -55)
-    segs = []  # polylines (list of points, width)
+    lw = lw or 10
+    hip = (0, -84) if not sit else (0, -55)
+    segs = []
     def limb(ox, oy, ang, ln, ang2=None, ln2=None, w=lw):
         r = math.radians(ang)
         ex, ey = ox - math.sin(r) * ln, oy + math.cos(r) * ln
@@ -186,69 +191,97 @@ def person(cr, x, y, s=1.0, la=20, ra=-20, le=None, re=None, ll=12, rl=-12, lean
         if ang2 is not None:
             r2 = math.radians(ang2); pts.append((ex - math.sin(r2) * ln2, ey + math.cos(r2) * ln2))
         segs.append((pts, w))
+    R = 46
     if not head_only:
-        # soft floor shadow
         cr.save(); cr.translate(0, 2); cr.scale(1, 0.22)
-        g = cairo.RadialGradient(0, 0, 0, 0, 0, 70)
+        g = cairo.RadialGradient(0, 0, 0, 0, 0, 60)
         g.add_color_stop_rgba(0, 0, 0, 0, 0.45 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
-        cr.set_source(g); circle(cr, 0, 0, 70); cr.fill(); cr.restore()
+        cr.set_source(g); circle(cr, 0, 0, 60); cr.fill(); cr.restore()
         if sit:
             limb(hip[0], hip[1], -80, 45, 0, 50); limb(hip[0], hip[1], -70, 45, 5, 50)
         else:
-            limb(hip[0], hip[1], ll, 82); limb(hip[0], hip[1], rl, 82)
+            limb(hip[0], hip[1], ll, 84); limb(hip[0], hip[1], rl, 84)
         lr = math.radians(lean)
-        sh = (hip[0] + math.sin(lr) * 75, hip[1] - math.cos(lr) * 75)
-        segs.append(([hip, sh], lw * 2.3))
-        limb(sh[0], sh[1] + 8, la, 42, le if le is not None else la, 40, lw * 0.85)
-        limb(sh[0], sh[1] + 8, ra, 42, re if re is not None else ra, 40, lw * 0.85)
-        hx, hy = sh[0] + math.sin(lr) * 36, sh[1] - math.cos(lr) * 36
-        shade = tuple(c * 0.62 for c in col)
-        def draw(dx, dy, wmul, c, al):
-            for pts, w in segs:
-                cr.move_to(pts[0][0] + dx, pts[0][1] + dy)
-                for p in pts[1:]: cr.line_to(p[0] + dx, p[1] + dy)
-                cr.set_source_rgba(*c, al); cr.set_line_width(w * wmul); cr.stroke()
-        draw(0, 0, 1.18, shade, a)            # rim / shadow side
-        draw(-1.5, -1.5, 1.0, col, a)          # body
-        draw(-4, -4, 0.38, (1, 1, 1), 0.55 * a)  # specular highlight
+        sh = (hip[0] + math.sin(lr) * 72, hip[1] - math.cos(lr) * 72)
+        segs.append(([hip, sh], lw * 1.25))
+        limb(sh[0], sh[1] + 6, la, 40, le if le is not None else la, 38)
+        limb(sh[0], sh[1] + 6, ra, 40, re if re is not None else ra, 38)
+        hx, hy = sh[0] + math.sin(lr) * (R + 2), sh[1] - math.cos(lr) * (R + 2)
+        for pts, w in segs:  # black outline
+            cr.move_to(*pts[0]); [cr.line_to(*p) for p in pts[1:]]
+            cr.set_source_rgba(*OUTLINE, a); cr.set_line_width(w + 9); cr.stroke()
+        for pts, w in segs:  # white fill
+            cr.move_to(*pts[0]); [cr.line_to(*p) for p in pts[1:]]
+            cr.set_source_rgba(*col, a); cr.set_line_width(w); cr.stroke()
+        # hands: small round mitts
+        for pts, w in segs[-2:]:
+            px_, py_ = pts[-1]
+            circle(cr, px_, py_, 9); cr.set_source_rgba(*OUTLINE, a); cr.fill()
+            circle(cr, px_, py_, 6); cr.set_source_rgba(*col, a); cr.fill()
     else:
         hx, hy = 0, 0
-    # head: shaded sphere
-    R = 38
-    g = cairo.RadialGradient(hx - 11, hy - 13, 3, hx, hy, R * 1.05)
-    g.add_color_stop_rgba(0, min(1, col[0] + 0.08), min(1, col[1] + 0.08), min(1, col[2] + 0.08), a)
-    g.add_color_stop_rgba(0.6, *col, a)
-    g.add_color_stop_rgba(1, *(c * 0.6 for c in col), a)
+    # head: flat white disc, thick black outline, soft inner shade
+    circle(cr, hx, hy, R + 4); cr.set_source_rgba(*OUTLINE, a); cr.fill()
+    g = cairo.RadialGradient(hx - 14, hy - 16, 4, hx, hy, R)
+    g.add_color_stop_rgba(0, min(1, col[0] + 0.05), min(1, col[1] + 0.05), min(1, col[2] + 0.05), a)
+    g.add_color_stop_rgba(0.75, *col, a)
+    g.add_color_stop_rgba(1, *(c * 0.82 for c in col), a)
     cr.set_source(g); circle(cr, hx, hy, R); cr.fill()
-    circle(cr, hx - 12, hy - 14, 7); cr.set_source_rgba(1, 1, 1, 0.55 * a); cr.fill()
-    # face (dark features)
-    cr.set_source_rgba(*DARK, a)
-    ex = look * 6
+    ex = look * 7
+    D = OUTLINE
+    def brow(x1, y1, x2, y2, w=4.5):
+        line(cr, hx + x1 + ex, hy + y1, hx + x2 + ex, hy + y2, D, w, a)
+    def mouth_arc(cy, r, a0, a1, w=4.5):
+        cr.new_path(); cr.arc(hx + ex, hy + cy, r, a0 * math.pi, a1 * math.pi)
+        cr.set_source_rgba(*D, a); cr.set_line_width(w); cr.stroke()
+    # eyes
     if face == "tired":
-        line(cr, hx - 14 + ex, hy - 3, hx - 4 + ex, hy - 3, DARK, 4, a); line(cr, hx + 4 + ex, hy - 3, hx + 14 + ex, hy - 3, DARK, 4, a)
+        for sx in (-1, 1):
+            cr.new_path(); cr.arc(hx + sx * 13 + ex, hy - 4, 7, 0, math.pi); cr.close_path(); cr.set_source_rgba(*D, a); cr.fill()
+            line(cr, hx + sx * 13 + ex - 9, hy - 5, hx + sx * 13 + ex + 9, hy - 5, D, 4, a)
     elif face == "shock":
-        circle(cr, hx - 9 + ex, hy - 4, 5); cr.fill(); circle(cr, hx + 9 + ex, hy - 4, 5); cr.fill()
+        for sx in (-1, 1):
+            circle(cr, hx + sx * 14 + ex, hy - 6, 11); cr.set_source_rgba(*D, a); cr.fill()
+            circle(cr, hx + sx * 14 + ex, hy - 6, 8); cr.set_source_rgba(1, 1, 1, a); cr.fill()
+            circle(cr, hx + sx * 14 + ex * 1.4, hy - 6, 4.5); cr.set_source_rgba(*D, a); cr.fill()
     else:
-        circle(cr, hx - 9 + ex, hy - 4, 3.8); cr.fill(); circle(cr, hx + 9 + ex, hy - 4, 3.8); cr.fill()
-    cr.set_line_width(3.5); cr.set_source_rgba(*DARK, a)
+        for sx in (-1, 1):
+            cr.save(); cr.translate(hx + sx * 13 + ex, hy - 5); cr.scale(1, 1.35)
+            circle(cr, 0, 0, 5); cr.set_source_rgba(*D, a); cr.fill(); cr.restore()
+            circle(cr, hx + sx * 13 + ex + 1.5, hy - 8, 1.6); cr.set_source_rgba(1, 1, 1, 0.9 * a); cr.fill()
+    # brows + mouth per emotion
     if face == "angry":
-        line(cr, hx - 18 + ex, hy - 16, hx - 4 + ex, hy - 10, DARK, 4, a); line(cr, hx + 18 + ex, hy - 16, hx + 4 + ex, hy - 10, DARK, 4, a)
-        cr.set_line_width(3.5); cr.set_source_rgba(*DARK, a)
-        cr.arc(hx + ex, hy + 20, 9, 1.2 * math.pi, 1.8 * math.pi); cr.stroke()
+        brow(-24, -24, -6, -14, 5.5); brow(24, -24, 6, -14, 5.5)
+        mouth_arc(26, 11, 1.15, 1.85)
     elif face == "cold":
-        line(cr, hx - 15 + ex, hy - 9, hx - 3 + ex, hy - 9, DARK, 3, a); line(cr, hx + 3 + ex, hy - 9, hx + 15 + ex, hy - 9, DARK, 3, a)
-        cr.set_line_width(3.5); cr.set_source_rgba(*DARK, a)
-        cr.arc(hx + ex + 2, hy + 4, 9, 0.25 * math.pi, 0.6 * math.pi); cr.stroke()
-    elif face in ("happy",):
-        cr.arc(hx + ex, hy + 5, 10, 0.15 * math.pi, 0.85 * math.pi); cr.stroke()
-    elif face in ("sad", "tired"):
-        cr.arc(hx + ex, hy + 18, 9, 1.2 * math.pi, 1.8 * math.pi); cr.stroke()
+        brow(-22, -17, -5, -15); brow(22, -21, 5, -15)
+        mouth_arc(6, 11, 0.2, 0.55)
+    elif face == "happy":
+        brow(-21, -19, -6, -22); brow(21, -19, 6, -22)
+        cr.new_path(); cr.move_to(hx - 14 + ex, hy + 9); cr.arc_negative(hx + ex, hy + 9, 14, math.pi, 0); cr.close_path()
+        cr.new_path(); cr.arc(hx + ex, hy + 9, 14, 0, math.pi); cr.close_path(); cr.set_source_rgba(*D, a); cr.fill()
+        cr.new_path(); cr.arc(hx + ex, hy + 15, 7, 0.1 * math.pi, 0.9 * math.pi); cr.close_path(); cr.set_source_rgba(0.95, 0.45, 0.5, a); cr.fill()
+    elif face == "sad":
+        brow(-21, -16, -6, -21); brow(21, -16, 6, -21)
+        mouth_arc(24, 10, 1.15, 1.85)
+    elif face == "tired":
+        brow(-21, -14, -6, -16); brow(21, -14, 6, -16)
+        mouth_arc(24, 9, 1.2, 1.8)
     elif face == "shock":
-        circle(cr, hx + ex, hy + 12, 5); cr.stroke()
+        brow(-24, -25, -6, -28); brow(24, -25, 6, -28)
+        cr.save(); cr.translate(hx + ex, hy + 18); cr.scale(1, 1.3)
+        circle(cr, 0, 0, 8); cr.set_source_rgba(*D, a); cr.fill(); cr.restore()
+        # sweat drop
+        dx_, dy_ = hx + 34, hy - 22
+        cr.new_path(); cr.move_to(dx_, dy_ - 12); cr.curve_to(dx_ + 9, dy_, dx_ + 7, dy_ + 9, dx_, dy_ + 9)
+        cr.curve_to(dx_ - 7, dy_ + 9, dx_ - 9, dy_, dx_, dy_ - 12); cr.close_path(); cr.set_source_rgba(0.45, 0.75, 1.0, a); cr.fill()
     elif face == "strain":
-        cr.move_to(hx - 9 + ex, hy + 12); cr.line_to(hx - 3 + ex, hy + 8); cr.line_to(hx + 3 + ex, hy + 12); cr.line_to(hx + 9 + ex, hy + 8); cr.stroke()
+        brow(-22, -20, -6, -15); brow(22, -20, 6, -15)
+        cr.move_to(hx - 12 + ex, hy + 16); cr.line_to(hx - 4 + ex, hy + 11); cr.line_to(hx + 4 + ex, hy + 16); cr.line_to(hx + 12 + ex, hy + 11)
+        cr.set_source_rgba(*D, a); cr.set_line_width(4.5); cr.stroke()
     else:
-        cr.move_to(hx - 7 + ex, hy + 11); cr.line_to(hx + 7 + ex, hy + 11); cr.stroke()
+        brow(-20, -19, -7, -19); brow(20, -19, 7, -19)
+        line(cr, hx - 8 + ex, hy + 15, hx + 8 + ex, hy + 15, D, 4.5, a)
     cr.restore()
     return x + hx * s, y + hy * s
 
