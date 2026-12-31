@@ -30,7 +30,7 @@ Take the FIRST row whose id is not in EPISODES.md. One video per day.
 | d21 | build | Every Level of Loneliness | thumbs/Day21.jpg | d21-every-level-of-loneliness |
 | d22 | build | Every Level of Mental Toughness | thumbs/Day22.jpg | d22-every-level-of-mental-toughness |
 
-Thumbnails: Daniel is making new, more eye-catching ones (ChatGPT image prompts) for d09–d22. If a newer file arrives for a DayNN, it replaces the old one. If a row has no thumbnail file yet when its day comes, email Daniel and build with a pro_thumb.py thumbnail.
+Thumbnails: Day09–Day22 are Daniel's new stick-man Flow thumbnails (received 2026-12-31). Use them as they are. If a row has no thumbnail file when its day comes, email Daniel and build a pro_thumb.py thumbnail.
 When only 3 "build" rows are left without EPISODES entries, add to the email: "Thumbnails are running out — please send the next batch."
 When all rows are used: pick a new topic yourself in the same formats ("Every Level of ___", "X vs Y", "Every ___ Explained"),
 add it as the next row, and make the thumbnail with engine/thumb tools (no Daniel thumbnail), and tell Daniel in the email.
