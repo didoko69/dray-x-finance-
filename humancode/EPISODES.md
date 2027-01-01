@@ -11,3 +11,4 @@ date | id | title | video id | length
 2026-12-29 | d07 | IQ vs EQ: Which One Actually Wins? | WFtTMy0so3U | 8:18, Day07 thumb, notify off (a first upload by mistake went to the default Zapier YouTube connection/other channel as K7qVRhjfDX4 and was set to private)
 2026-12-30 | d08 | Every Level of Focus (Distracted to Locked In) | L8mMGSu3rz8 | 8:27, Day08 thumb, notify off
 2026-12-31 | d09 | Dark Psychology Tricks Used on You Every Day | lwovj-S6rpQ | 8:36, Day09 thumb, notify off
+2027-01-01 | d10 | Rich Mindset vs Poor Mindset: It's in Your Head | cvCYl7GsRTo | 8:20, Day10 thumb, notify off
